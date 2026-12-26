@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:accessibilityHeading="true"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/sheet_title"
+        android:textColor="@color/ink"
+        android:textSize="26sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/sheet_intro"
+            android:textColor="@color/muted"
+            android:textSize="16sp" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:labelFor="@+id/url"
+            android:text="@string/url_label" />
+
+        <EditText
+            android:id="@+id/url"
+            style="@style/Field"
+            android:hint="@string/url_hint"
+            android:inputType="textUri" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:labelFor="@+id/key"
+            android:text="@string/key_label" />
+
+        <EditText
+            android:id="@+id/key"
+            style="@style/Field"
+            android:inputType="textVisiblePassword|textNoSuggestions" />
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:accessibilityLiveRegion="polite"
+            android:textColor="@color/ink"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/connect"
+            style="@style/PrimaryButton"
+            android:layout_marginTop="16dp"
+            android:text="@string/connect" />
+
+        <Button
+            android:id="@+id/disconnect"
+            style="@style/TextButton"
+            android:layout_marginTop="8dp"
+            android:text="@string/disconnect"
+            android:textColor="@color/alert" />
+    </LinearLayout>
+</ScrollView>

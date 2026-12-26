@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Medicine Reminder</string>
+    <string name="add_reminder">Add medicine</string>
+    <string name="empty_title">No medicines yet</string>
+    <string name="empty_text">Add a medicine, its dosage and a time. Your phone will ring when it\'s due.</string>
+    <string name="next_dose">Next: %1$s\n%2$s</string>
+    <string name="ringing_now">Due now: %1$s\nTap to respond</string>
+    <string name="no_alarms">All alarms are off</string>
+    <string name="dosage_and_days">%1$s · %2$s</string>
+    <string name="ringing_status">Due now</string>
+    <string name="snoozed_until">Snoozed until: %1$s</string>
+    <string name="taken_at">Last taken: %1$s</string>
+    <string name="missed_at">Missed: %1$s</string>
+    <string name="alarm_for">Alarm for %1$s</string>
+
+    <string name="add_title">Add medicine</string>
+    <string name="edit_title">Edit medicine</string>
+    <string name="name_label">Medicine name</string>
+    <string name="name_hint">e.g. Vitamin C</string>
+    <string name="name_missing">Enter the medicine name</string>
+    <string name="dosage_label">Dosage</string>
+    <string name="dosage_hint">e.g. 1 tablet, 500 mg</string>
+    <string name="dosage_missing">Enter the dosage</string>
+    <string name="time_label">Alarm time</string>
+    <string name="days_label">Repeat on</string>
+    <string name="every_day">Every day</string>
+    <string name="once">Once</string>
+    <string name="once_explained">No days selected: rings once</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="saved">Alarm set: %1$s</string>
+    <string name="saved_off">Saved. This alarm is off.</string>
+    <string name="delete">Delete</string>
+    <string name="keep">Keep</string>
+    <string name="delete_question">Delete %1$s?</string>
+    <string name="delete_explained">Its alarm will no longer ring.</string>
+
+    <string name="time_to_take">Time to take</string>
+    <string name="time_for">Time to take %1$s</string>
+    <string name="taken">Taken</string>
+    <string name="mark_taken">Mark as taken</string>
+    <string name="snooze">Snooze 10 min</string>
+    <plurals name="more_due">
+        <item quantity="one">%1$d more due</item>
+        <item quantity="other">%1$d more due</item>
+    </plurals>
+    <string name="missed_title">Missed: %1$s</string>
+    <string name="missed_text">%1$s, due %2$s</string>
+    <string name="channel_ringing">Medicine alarms</string>
+    <string name="channel_missed">Missed medicines</string>
+
+    <string name="warn_exact">Alarms may ring late. Allow this app to set exact alarms.</string>
+    <string name="warn_notifications">Notifications are off, so the alarm screen can\'t appear.</string>
+    <string name="warn_full_screen">Allow full-screen notifications so the alarm shows on a locked phone.</string>
+    <string name="warn_volume">Alarm volume is at zero. You won\'t hear alarms.</string>
+    <string name="fix">Open settings</string>
+
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="day_and_time">%1$s, %2$s</string>
+
+    <string name="history">History</string>
+    <string name="history_empty">Taken and missed doses will appear here.</string>
+    <string name="status_missed">Missed. Tap to correct.</string>
+    <string name="taken_at_short">Taken: %1$s</string>
+    <string name="correct_title">Did you take %1$s?</string>
+    <string name="correct_text">It was due %1$s and is recorded as missed.</string>
+    <string name="took_on_time">Took it on time</string>
+    <string name="taking_now">Taken just now</string>
+
+    <string name="sheet_title">Google Sheets</string>
+    <string name="sheet_intro">Copies each dose to your own Google Sheet. Medicine names, dosages and times are sent to that sheet and nowhere else.</string>
+    <string name="url_label">Web app URL</string>
+    <string name="url_hint">https://script.google.com/…/exec</string>
+    <string name="url_wrong">Paste the web app URL from Deploy. It ends in /exec.</string>
+    <string name="key_label">Secret key</string>
+    <string name="key_missing">Enter the key shown in your sheet</string>
+    <string name="connect">Connect and test</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="connecting">Testing the connection…</string>
+    <string name="not_saved">Not connected. %1$s</string>
+    <string name="sheet_off">Not connected to Google Sheets</string>
+    <string name="sheet_ok">Google Sheets is up to date</string>
+    <plurals name="sheet_waiting">
+        <item quantity="one">%1$d dose waiting to be sent to Google Sheets</item>
+        <item quantity="other">%1$d doses waiting to be sent to Google Sheets</item>
+    </plurals>
+    <string name="sheet_bad_key">The secret key doesn\'t match the one in your sheet.</string>
+    <string name="sheet_not_set_up">In your sheet, open Medicine Reminder &gt; Set up / show key first.</string>
+    <string name="sheet_no_access">Google asked for a sign-in. Deploy the web app with access set to Anyone.</string>
+    <string name="sheet_not_found">This web app no longer exists. Copy the current URL from Deploy &gt; Manage deployments.</string>
+    <string name="sheet_bad_headers">The headers in the Dose History sheet were changed. Restore them to continue.</string>
+    <string name="sheet_rejected">The script didn\'t accept the data. Check that you pasted the whole script.</string>
+    <string name="sheet_busy">Google Sheets didn\'t respond properly. Try again in a minute.</string>
+    <string name="sheet_offline">Couldn\'t reach Google. Check your internet connection.</string>
+    <string name="warn_sheet">Doses aren\'t being saved to Google Sheets. They\'re safe on this phone.</string>
+    <string name="fix_sheet">Check connection</string>
+</resources>

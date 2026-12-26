@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0D1B19</color>
+    <color name="surface">#172927</color>
+    <color name="ink">#E6F0EE</color>
+    <color name="muted">#A3B8B4</color>
+    <color name="line">#6F8783</color>
+    <color name="primary">#6FD0C3</color>
+    <color name="on_primary">#04302B</color>
+    <color name="alert">#FFA796</color>
+    <color name="alert_surface">#43211B</color>
+    <bool name="light_bars">false</bool>
+</resources>
